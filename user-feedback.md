@@ -5,15 +5,12 @@
 ### Input
 
 > *"User interface leads user to liking the burrito, but I found I actually don't really like this burrito.  Unclear how to proceed, just leaving page felt incorrect.*
-<br>
 > *Approximately 30% of the population has a gene that makes cilantro taste bad, so presenting a cilantro-containing burrito to all users may result in audience loss"*
 
 > *"I can new like it every time I open the page
-<br>
 > all the likes"*
 
 > *"I wouldn't even like this burrito
-<br>
 > pretty picture though"*
 
 > This is a crime against burrito. Also on my phone burrito isn't scaled well.
@@ -21,7 +18,6 @@
 > That's not a burrito
 
 > "*IMO that's a weak burrito.*
-<br>
 > *Now that i look at it more thats literally a burger wrapped in a tortilla*"
 
 <br>

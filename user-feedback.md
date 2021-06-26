@@ -35,4 +35,4 @@
   </li>
 <br>
 
-<p style="text-align: center;">🌯</p><details>
+🌯
